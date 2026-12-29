@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">Suhrob Qurbonmurodov</title><desc id="desc">Software developer and engineering student</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101722"/><stop offset="1" stop-color="#1d2c3a"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b6d5d7" stroke-opacity=".065"/></pattern></defs>
+<rect width="1000" height="240" rx="14" fill="url(#bg)"/><rect width="1000" height="240" rx="14" fill="url(#grid)"/>
+<path d="M810 0L670 240M885 0L745 240M960 0L820 240" stroke="#7dd3c6" opacity=".17" stroke-width="2"/>
+<rect x="48" y="45" width="36" height="4" rx="2" fill="#7dd3c6"/>
+<text x="48" y="76" font-family="Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#7dd3c6">ENGINEERING / SOFTWARE</text>
+<text x="48" y="131" font-family="Arial,sans-serif" font-size="43" font-weight="700" fill="#f3f5f7">Suhrob Qurbonmurodov</text>
+<text x="50" y="168" font-family="Arial,sans-serif" font-size="21" fill="#b9c8d4">Building practical software. Learning by doing.</text>
+<text x="50" y="205" font-family="monospace" font-size="13" fill="#8fa6b4">JAVA · PYTHON · WEB DEVELOPMENT</text>
+<g transform="translate(860 101)" stroke="#7dd3c6" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-25-16L-45 0l20 16M25-16L45 0 25 16M10-29L-10 29"/></g></svg>
